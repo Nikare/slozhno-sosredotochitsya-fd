@@ -1,5 +1,117 @@
 /* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
 
+/* mixins */
+.title-decor {
+  color: var(--theme-color);
+  font-weight: bold;
+  background-color: var(--accent-color);
+}
+
+.decorated-zone {
+  position: relative;
+}
+
+.decorated-zone::before,
+.decorated-zone::after {
+  content: '';
+  position: absolute;
+  display: block;
+  width: 25px;
+  height: 25px;
+  border: 1px solid var(--accent-color);
+}
+
+.decorated-zone::before {
+  top: 10px;
+  right: 0;
+  border-bottom: none;
+  border-left: none;
+}
+
+.decorated-zone::after {
+  bottom: 10px;
+  left: 0;
+  border-top: none;
+  border-right: none;
+}
+
+/* page */
 .page {
-  /* сохраните в разметке и стилях класс page у тега body. Он удобен, чтобы составлять селекторы для разных цветовых тем. */
+  padding: 0 10px;
+  background: var(--theme-color) var(--page-bg-image) 50% no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+/* header */
+.header {
+  display: grid;
+  height: 100dvh;
+  min-height: 668px;
+}
+
+.header__rec-decor {
+  position: absolute;
+  top: 11px;
+  right: 10px;
+  display: flex;
+  justify-self: end;
+  align-items: center;
+  color: var(--accent-color);
+  line-height: 25px;
+}
+
+.header__rec-decor::after {
+  content: '';
+  display: block;
+  margin-inline-start: 10px;
+  border-radius: 50%;
+  box-shadow: 0 0 4px 2px var(--accent-color);
+  background-color: var(--accent-color);
+  inline-size: 9px;
+  block-size: 9px;
+}
+
+.header__theme-menu {
+  justify-self: end;
+  margin-block-start: 75px;
+}
+
+.header__theme-menu-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-inline-size: 70px;
+}
+
+.header__theme-menu-button {
+  width: 100%;
+  border: 1px solid transparent;
+  color: var(--accent-color);
+  line-height: 1;
+  text-transform: lowercase;
+  background: none;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  padding: 3px 0;
+}
+
+.header__theme-menu-button_active {
+  border-color: var(--accent-color);
+  cursor: default;
+}
+
+.header__title {
+  color: var(--secondary-color);
+  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  line-height: 0.825;
+  text-transform: lowercase;
+  text-shadow: 4px 4px 0 var(--accent-color);
+}
+
+.header__text {
+  justify-self: end;
+  align-self: start;
+  max-inline-size: 364px;
 }
