@@ -1,9 +1,16 @@
 /* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
 
 /* mixins */
+.title {
+  color: var(--secondary-color);
+  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+  line-height: 0.825;
+  text-transform: lowercase;
+}
+
 .title-decor {
   color: var(--theme-color);
-  font-weight: bold;
+  font-size: 1.125rem;
   background-color: var(--accent-color);
 }
 
@@ -23,21 +30,38 @@
 
 .decorated-zone::before {
   top: 10px;
-  right: 0;
+  right: 10px;
   border-bottom: none;
   border-left: none;
 }
 
 .decorated-zone::after {
   bottom: 10px;
-  left: 0;
+  left: 10px;
   border-top: none;
   border-right: none;
 }
 
+.link {
+  border: 1px solid transparent;
+  text-decoration: none;
+  text-shadow: 2px 2px 0 var(--accent-color);
+}
+
+.link:hover {
+  border-bottom-color: var(--primary-color);
+}
+
+.link:focus {
+  outline: none;
+}
+
+.link:focus-visible {
+  border-color: var(--primary-color);
+}
+
 /* page */
 .page {
-  padding: 0 10px;
   background: var(--theme-color) var(--page-bg-image) 50% no-repeat;
   background-size: cover;
   background-attachment: fixed;
@@ -47,13 +71,14 @@
 .header {
   display: grid;
   height: 100dvh;
-  min-height: 668px;
+  padding: 10px;
+  min-block-size: 668px;
 }
 
 .header__rec-decor {
   position: absolute;
-  top: 11px;
-  right: 10px;
+  top: 12px;
+  right: 20px;
   display: flex;
   justify-self: end;
   align-items: center;
@@ -87,31 +112,95 @@
 .header__theme-menu-button {
   width: 100%;
   border: 1px solid transparent;
+  padding: 3px 0;
   color: var(--accent-color);
   line-height: 1;
   text-transform: lowercase;
   background: none;
   cursor: pointer;
-  -webkit-appearance: none;
-  appearance: none;
-  padding: 3px 0;
+}
+
+.header__theme-menu-button:hover {
+  border-color: color-mix(in srgb, var(--accent-color) 40%, transparent);
+}
+
+.header__theme-menu-button:focus {
+  outline: none;
+}
+
+.header__theme-menu-button:focus-visible {
+  border-bottom-color: var(--accent-color);
 }
 
 .header__theme-menu-button_active {
   border-color: var(--accent-color);
-  cursor: default;
+  pointer-events: none;
 }
 
 .header__title {
-  color: var(--secondary-color);
-  font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
-  line-height: 0.825;
-  text-transform: lowercase;
   text-shadow: 4px 4px 0 var(--accent-color);
 }
 
 .header__text {
   justify-self: end;
   align-self: start;
+  font-weight: bold;
   max-inline-size: 364px;
+}
+
+/* main */
+.main {
+  padding: 15px 0;
+  background-color: var(--theme-color);
+}
+
+/* section */
+.section {
+  padding: 25px 10px;
+}
+
+.section__title {
+  color: var(--accent-color);
+  font-size: 1.125rem;
+}
+
+.section__subtitle {
+  margin-block-start: 20px;
+  font-weight: bold;
+}
+
+.section__item {
+  margin-block-start: 20px;
+}
+
+.section__item-text {
+  margin-block-start: 10px;
+  color: var(--primary-color);
+}
+
+.section__subtitle ~ .section__list .section__item-title {
+  font-weight: normal;
+}
+
+/* gallery */
+.gallery__images {
+  display: grid;
+  gap: 10px;
+  margin-block-start: 10px;
+}
+
+.gallery__image {
+  inline-size: 100%;
+}
+
+/* footer */
+.footer {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100dvh;
+  padding: 10px;
+  background-color: var(--theme-color);
+  min-block-size: 668px;
 }
