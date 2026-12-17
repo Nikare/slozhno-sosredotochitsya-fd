@@ -26,3 +26,20 @@
 .theme-light .footer {
   text-shadow: 3px 3px 0 var(--accent-color);
 }
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --page-bg-image: url('../images/cover-image-light.png');
+    --bg-color: #fff1f7;
+
+    --main-title-color: #ffc2e6;
+    --second-title-color: #353430;
+    --title-color: #353430;
+
+    --decor-color: #353430;
+    --menu-color: #353430;
+
+    --text-color: #353430;
+    --accent-color: #ff8dcb;
+  }
+}
