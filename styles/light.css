@@ -23,10 +23,6 @@
   display: none;
 }
 
-.theme-light .footer {
-  text-shadow: 3px 3px 0 var(--accent-color);
-}
-
 @media (prefers-color-scheme: light) {
   :root {
     --page-bg-image: url('../images/cover-image-light.png');

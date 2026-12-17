@@ -17,12 +17,4 @@
 
   --text-color: #f1b2ce;
   --accent-color: #ff0070;
-
-  --gap: 10px;
-}
-
-@media (width >= 768px) {
-  :root.theme-dark {
-    --gap: 20px;
-  }
 }
