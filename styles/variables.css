@@ -4,11 +4,17 @@
 */
 :root {
   --page-bg-image: url('../images/cover-image-dark.png');
+  --bg-color: #000028;
 
-  --theme-color: #000028;
+  --main-title-color: #db00ff;
+  --second-title-color: #ff0070;
+  --title-color: #000028;
+
+  --decor-color: #ff0070;
+  --menu-color: #ff0070;
+
+  --text-color: #f1b2ce;
   --accent-color: #ff0070;
-  --primary-color: #f1b2ce;
-  --secondary-color: #db00ff;
 
   --gap: 10px;
 }
