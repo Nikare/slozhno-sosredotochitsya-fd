@@ -9,4 +9,12 @@
   --accent-color: #ff0070;
   --primary-color: #f1b2ce;
   --secondary-color: #db00ff;
+
+  --gap: 10px;
+}
+
+@media (width >= 768px) {
+  :root {
+    --gap: 20px;
+  }
 }
