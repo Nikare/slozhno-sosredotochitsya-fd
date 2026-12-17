@@ -291,8 +291,7 @@
     max-inline-size: 491px;
   }
 
-  .section:nth-child(even) .section__list {
-    display: grid;
+  .section__list--expanded {
     grid-template-columns: repeat(3, 1fr);
   }
 }

@@ -38,4 +38,8 @@
     --text-color: #353430;
     --accent-color: #ff8dcb;
   }
+
+  .header__rec-decor {
+    display: none;
+  }
 }
